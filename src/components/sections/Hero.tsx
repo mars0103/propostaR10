@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import Image from "next/image";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -76,17 +75,6 @@ export default function Hero() {
 
       {/* Yellow accent line bottom */}
       <div className="absolute bottom-0 left-0 right-0 h-1 bg-yellow z-20" />
-
-      {/* Nav */}
-      <nav className="absolute top-0 left-0 right-0 z-20 flex items-center justify-between px-6 md:px-14 py-6">
-        <Image src="/images/logo.svg" alt="R10 Legacy" width={120} height={36} className="brightness-0 invert" />
-        <button
-          onClick={() => document.getElementById("section-investment")?.scrollIntoView({ behavior: "smooth" })}
-          className="hidden md:flex items-center gap-2 text-white border border-white/30 hover:border-yellow hover:text-yellow transition-colors duration-300 px-5 py-2.5 text-xs tracking-widest uppercase font-body font-semibold"
-        >
-          Ver Proposta
-        </button>
-      </nav>
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-end px-6 md:px-14 pb-16 md:pb-24">
