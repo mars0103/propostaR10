@@ -85,9 +85,27 @@ export default function Investment() {
               R$ 0
             </div>
 
-            <p className="inv-reveal font-body text-lg text-ink/60">
-              À vista ou parcelado — consulte condições.
-            </p>
+            <div className="inv-reveal flex flex-col gap-3 pt-2">
+              <div className="flex items-center gap-3">
+                <div className="w-5 h-5 bg-ink flex items-center justify-center shrink-0">
+                  <span className="text-yellow font-bold text-xs">1</span>
+                </div>
+                <p className="font-body text-sm text-ink font-medium">
+                  <strong>50% na aprovação</strong> — R$ 7.000
+                </p>
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="w-5 h-5 bg-ink flex items-center justify-center shrink-0">
+                  <span className="text-yellow font-bold text-xs">2</span>
+                </div>
+                <p className="font-body text-sm text-ink font-medium">
+                  <strong>50% na entrega</strong> — R$ 7.000
+                </p>
+              </div>
+              <p className="font-body text-xs text-ink/40 mt-1 pl-8">
+                Parcelamento disponível via maquininha com juros da operadora.
+              </p>
+            </div>
 
             <div className="inv-reveal flex flex-col gap-3 pt-6 border-t-2 border-ink/20">
               <p className="font-body text-sm text-ink/50 tracking-widest uppercase">Proposta válida por</p>
